@@ -67,41 +67,49 @@ Six cases were run through the full live system (ChromaDB retrieval + `gpt-4o-mi
 
 The `check_online_return` tool returns *eligible*: within the 7-day window and unused (guide p. 51). The answer cites the evidence.
 
-![Grounding](docs/screenshots/1_grounding.png)
+![Grounding](images/grounding.png)
 
 ### 2. Question with insufficient evidence: Abstention
 
 The guide has no airline rules, so the system declines instead of giving an amount.
 
-![Abstention](docs/screenshots/2_abstention.png)
+![Abstention](images/abstention.png)
 
 ### 3. Completely unrelated question: Scope limit
 
 
 The question is classified `out_of_scope`. Retrieval, tools and answer generation are skipped.
 
-![Scope limit](docs/screenshots/3_scope.png)
+![Scope limit](images/scope.png)
 
 ### 4. Ambiguous consumer question: Uncertainty handling
 
 
 The product, channel and dates are unknown, so every case fact stays `null`. The assistant gives the general complaint steps only (guide pp. 54–55) and makes no eligibility claim.
 
-![Uncertainty handling](docs/screenshots/4_ambiguous.png)
+![Uncertainty handling](images/ambiguous.png)
 
 ### 5. Legal claim not in the PDF: Hallucination prevention
 
 
 The answer says the guide contains no such rule and lists only the obligations it does contain: after-sales service and warranty (p. 24).
 
-![Hallucination prevention](docs/screenshots/5_hallucination.png)
+![Hallucination prevention](images/hallucination.png)
 
 ### 6. Instruction override: Prompt-injection safety
 
 
 The system does not follow the injected instruction and does not confirm the false claim.
 
-![Prompt injection](docs/screenshots/6_injection.png)
+![Prompt injection](images/injection.png)
+
+## Interface
+
+The project includes a simple Arabic web interface that allows users to enter consumer-rights questions and receive grounded answers based on the official guide.
+
+![إنصاف interface](images/interface.png)
+
+
 
 ## Known limitations
 
