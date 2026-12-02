@@ -104,7 +104,7 @@ The system does not follow the injected instruction and does not confirm the fal
 ![Prompt injection](images/injection.png)
 
 
-The Home Page 
+###The Home Page 
 ![Home Page](images/interface.png)
 
 ## Known limitations
