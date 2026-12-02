@@ -68,7 +68,7 @@ Six cases were run through the full live system (ChromaDB retrieval + `gpt-4o-mi
 
 The `check_online_return` tool returns *eligible*: within the 7-day window and unused (guide p. 51). The answer cites the evidence.
 
-![Grounding](docs/screenshots/1_grounding.png)
+![Grounding](images/grounding.png)
 
 ### 2. Question with insufficient evidence: Abstention
 
