@@ -10,7 +10,7 @@ A retrieval-augmented (RAG) assistant that answers Arabic consumer-rights questi
 |---|---|
 | [consumer_rights_full_system.ipynb](consumer_rights_full_system.ipynb) | **The integrated system**: retrieval, classification, extraction, tools, grounded answers and the web UI in one notebook |
 | [llm_classification_tools.ipynb](llm_classification_tools.ipynb) | The LLM, classification and tools part on its own, with mock evidence |
-| [consumer_rights_assistant (1).ipynb](consumer_rights_assistant%20(1).ipynb) | The retrieval part on its own: PDF chunking, embeddings and ChromaDB |
+| [consumer_rights_assistant.ipynb](consumer_rights_assistant%20(1).ipynb) | The retrieval part on its own: PDF chunking, embeddings and ChromaDB |
 | [data/consumer_rights_guide.pdf](data/consumer_rights_guide.pdf) | The knowledge source |
 
 ## How it works
